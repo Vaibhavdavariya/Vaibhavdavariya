@@ -50,18 +50,18 @@
 # 📊 GitHub Stats:  
 
   
-  ![](https://github-readme-stats.vercel.app/api/top-langs/?username=harshintech&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)<img src="https://static.vecteezy.com/system/resources/previews/041/306/255/non_2x/ai-generated-cute-baby-panda-cartoon-character-3d-rendering-free-png.png" alt="W3Schools.com" width="150px"></br>
-  ![](https://github-readme-stats.vercel.app/api?username=harshintech&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-  ![](https://github-readme-streak-stats.herokuapp.com/?user=harshintech&theme=dark&hide_border=false)
+  ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Vaibhavdavariya&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)<img src="https://static.vecteezy.com/system/resources/previews/041/306/255/non_2x/ai-generated-cute-baby-panda-cartoon-character-3d-rendering-free-png.png" alt="W3Schools.com" width="150px"></br>
+  ![](https://github-readme-stats.vercel.app/api?username=Vaibhavdavariya&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+  ![](https://github-readme-streak-stats.herokuapp.com/?user=vaibhavdavariya&theme=dark&hide_border=false)
  
 
 ### ✍ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=harshintech&limit=5&theme=dark&combine_all_yearly_contributions=true)
+![](https://github-contributor-stats.vercel.app/api?username=Vaibhavdavariya&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=harshintech&icon=0&color=12)](https://visitcount.itsvg.in)
+[![](https://visitcount.itsvg.in/api?id=Vaibhavdavariya&icon=0&color=12)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
